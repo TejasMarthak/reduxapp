@@ -1,8 +1,10 @@
 import React from "react";
+import { useSelector } from "react-redux";
 
 const Navbar = () => {
-  return (
-    <div>
+    const amount = useSelector(state => state.amount);
+    return (
+        <div>
       <nav className="navbar navbar-expand-lg navbar-dark bg-dark">
         <div className="container-fluid">
           <a className="navbar-brand" href="/">
@@ -33,7 +35,7 @@ const Navbar = () => {
               </li>
             </ul>
             <div>
-              <button disabled="True" className="btn btn-primary">Your Balance : 10000</button>
+              <button disabled="True" className="btn btn-primary">Your Balance : {amount}</button>
             </div>
           </div>
         </div>
